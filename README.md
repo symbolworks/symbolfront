@@ -1,6 +1,6 @@
 # Symbolfront
 
-**A context-driven frontend that exposes only the context and available actions originating from the middleware's current state.**
+**A context-driven frontend that exposes only the current context and available actions originating from the middleware's current state.**
 
 ## The idea
 
